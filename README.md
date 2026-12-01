@@ -14,6 +14,6 @@ of Code.
 You can install the development version of `mistlecode` like so:
 
 ``` r
-install.packages("devtools")
-devtools::install_github("guslipkin/mistlecode")
+install.packages("pak")
+pak::pkg_install("guslipkin/mistlecode")
 ```
