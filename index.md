@@ -1,0 +1,14 @@
+# `mistlecode`
+
+The goal of `mistlecode` is to help me (or you!) out a bit with Advent
+of Code.
+
+## Installation
+
+You can install the development version of `mistlecode` like so:
+
+``` r
+
+install.packages("pak")
+pak::pkg_install("guslipkin/mistlecode")
+```
